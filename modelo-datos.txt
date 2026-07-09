@@ -1,0 +1,22 @@
+Entidad: apoyo 
+
+Campos principales:
+- id: 12 
+- titulo: administrador  
+- descripcion
+- fecha: 09/07/2026
+
+Propósito:
+registrar apoyos que reciben cada cauasa para llevar un control de las peticiones de los ciudadanos 
+
+
+Entidad: causa
+
+Campos principales:
+- id: 5 
+- causa_id: 15
+- usuario: alejandro.
+- fecha: 09/02/2026
+
+Propósito:
+Guardar las causas comunitarias que serán visibles en la plataforma.

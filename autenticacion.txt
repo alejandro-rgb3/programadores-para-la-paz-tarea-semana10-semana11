@@ -1,0 +1,8 @@
+Qué es el login en una aplicación: el login es donde un usuario registra e igresa sus datos personales
+para que la plataforma lo identifique y le de acceso a siertas funciones.
+
+Por qué algunas rutas deben estar protegidas: para proteger la informacin sencible de los usuarios,
+registros internos o acciones que no  deben estar disponibles para otras personas 
+
+Qué tipo de información no debería exponerse públicamente: documentos de identidad, tokens, contrasañas, 
+direcciones...

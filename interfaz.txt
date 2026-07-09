@@ -1,0 +1,7 @@
+la interfaz contara con un formulario para que los usuarios creen una nueva causa, ingresando el 
+titulo una descripcion y fecha de publicacion 
+
+en la pagina principal se mostrara un listado con todas las causas disponibles para que cualquier 
+persona pueda conocerlas 
+
+cad boton tendra un boton que dice "apoyar"para que los usuarios puedan brindar apoyo
