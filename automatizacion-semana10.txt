@@ -1,0 +1,7 @@
+¿Qué evento activa el flujo?: el flujo se activa cuando se envia una peticion o cuando un cuidadano envia un reporte 
+a la plataforma 
+
+¿Qué mensaje se enviaría a Telegram?: se recivio un reporte, ingresa al sistema para revisarlo y darle seguimiento 
+
+¿Qué información no debería enviarse por seguridad?: no se deben dar nombres completos, numeros de identificacion, 
+contraseñas ni otros datos personales sencibles 

@@ -1,0 +1,7 @@
+1. como ciudadano quiero hacer un reporte con fotos y ubicacion para dejar evidencia de un problema en mi comunudad 
+
+2. como cordinador necesito recibir una nitificacion cuando se registre un nuevo reporte para antenderlo rapidamente 
+
+3. como miembro del grupo quiero consultar todos los reporte registrados para haer seguimirnto a cada caso 
+
+4. como ciudadano quiero conocer el estado de mi reporte para saber si ya esta siendo atendido 
